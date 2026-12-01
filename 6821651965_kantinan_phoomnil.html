@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>ลงทะเบียนซื้อลาบ</title>
+</head>
+<body>
+
+  <h2>ลงทะเบียนซื้อลาบ</h2>
+
+  <form action="#" method="post">
+    <fieldset>
+      <legend>ข้อมูลส่วนตัว/ข้อมูลติดต่อ</legend>
+
+      <p>
+        <label for="id_card">เลขประจำตัวประชาชน *<br>สำหรับเข้าใช้งานระบบ (Username)</label><br>
+        <input type="text" id="id_card" name="id_card" placeholder="เลขประจำตัวประชาชน" maxlength="13" required>
+      </p>
+
+      <p>
+        <label for="prefix">คำนำหน้าชื่อ *</label><br>
+        <select id="prefix" name="prefix" required>
+          <option value="" selected disabled>กรุณาเลือก</option>
+          <option value="นาย">นาย</option>
+          <option value="นาง">นาง</option>
+          <option value="นางสาว">นางสาว</option>
+        </select>
+      </p>
+
+      <p>
+        <label for="first_name">ชื่อ *</label><br>
+        <input type="text" id="first_name" name="first_name" placeholder="ชื่อจริง" required>
+      </p>
+
+      <p>
+        <label for="last_name">ชื่อสกุล *</label><br>
+        <input type="text" id="last_name" name="last_name" placeholder="ชื่อสกุล" required>
+      </p>
+
+      <p>
+        <label for="email">อีเมล์</label><br>
+        <input type="email" id="email" name="email" placeholder="อีเมล์">
+      </p>
+
+      <p>
+        <label for="phone">เบอร์โทร *</label><br>
+        <input type="tel" id="phone" name="phone" placeholder="เบอร์โทร" maxlength="10" required>
+      </p>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend>ข้อมูลรหัสผ่าน</legend>
+
+      <p>
+        <label for="password">รหัสผ่าน</label><br>
+        <input type="password" id="password" name="password" placeholder="รหัสผ่าน" required>
+      </p>
+
+      <p>
+        <label for="confirm_password">ยืนยันรหัสผ่าน</label><br>
+        <input type="password" id="confirm_password" name="confirm_password" placeholder="ยืนยันรหัสผ่าน" required>
+      </p>
+    </fieldset>
+
+    <p>
+      <button type="submit">ลงทะเบียน</button>
+      <button type="button" onclick="history.back()">ย้อนกลับ</button>
+    </p>
+  </form>
+
+</body>
+</html>
